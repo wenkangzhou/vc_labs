@@ -17,12 +17,8 @@ import type { Project, ProjectLink } from "../src/types/project";
 type Theme = "dark" | "light";
 
 const primaryLink = (project: Project): ProjectLink | undefined =>
-  project.links.find(
-    (link) =>
-      link.type === "product" ||
-      link.type === "demo" ||
-      link.type === "github",
-  );
+  project.links.find((link) => link.type === "product" || link.type === "demo") ??
+  (project.qrCode ? undefined : project.links.find((link) => link.type === "github"));
 
 function BrandMark() {
   return (
@@ -43,6 +39,9 @@ function ProjectTile({
 }) {
   const tileRef = useRef<HTMLElement>(null);
   const link = primaryLink(project);
+  const githubLink = project.links.find(
+    (candidate) => candidate.type === "github" && candidate.url !== link?.url,
+  );
   const isFeatured = index < 2;
   const tileStyle = {
     "--accent": project.theme,
@@ -70,7 +69,11 @@ function ProjectTile({
 
       <span className="tile-topline">
         <span>{project.englishName ?? project.id}</span>
-        <span className="tile-open-label">{link ? "OPEN" : "WECHAT"}</span>
+        {!githubLink && (
+          <span className="tile-open-label">
+            {!link ? "WECHAT" : link.type === "github" ? "GitHub" : "OPEN"}
+          </span>
+        )}
       </span>
 
       <span className="tile-copy">
@@ -117,6 +120,17 @@ function ProjectTile({
         >
           {content}
         </button>
+      )}
+      {githubLink && (
+        <a
+          className="tile-github"
+          href={githubLink.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`在 GitHub 查看 ${project.name}`}
+        >
+          GitHub ↗
+        </a>
       )}
     </article>
   );

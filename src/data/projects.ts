@@ -41,7 +41,10 @@ export const projects: Project[] = [
     updatedAt: "2026.08.05",
     progress: 92,
     note: "最初只是给自己用，后来发现训练数据也值得被认真对待。",
-    links: [{ type: "product", label: "打开 Run Blue", url: "https://runblue.yibuu.com/" }],
+    links: [
+      { type: "product", label: "打开 Run Blue", url: "https://runblue.yibuu.com/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/run_blue" },
+    ],
     limitation: "部分数据视图依赖 Strava 授权。",
   },
   {
@@ -63,7 +66,10 @@ export const projects: Project[] = [
     createdAt: "2025.11",
     updatedAt: "2026.08.02",
     progress: 88,
-    links: [{ type: "product", label: "打开 Math Train", url: "https://math-train.yibuu.com/" }],
+    links: [
+      { type: "product", label: "打开 Math Train", url: "https://math-train.yibuu.com/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/math_train" },
+    ],
   },
   {
     id: "biu-calendar",
@@ -83,7 +89,7 @@ export const projects: Project[] = [
     progress: 86,
     qrCode: "/biu-calendar-qr.png",
     note: "家庭日程、提醒和成员权限集中在一个轻量入口里。",
-    links: [],
+    links: [{ type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/biu_calendar" }],
   },
   {
     id: "moodrift",
@@ -102,7 +108,10 @@ export const projects: Project[] = [
     updatedAt: "2026.07.28",
     progress: 70,
     note: "先把复杂的情绪，做成一个愿意停留的入口。",
-    links: [{ type: "product", label: "打开 Moodrift", url: "https://moodrift.yibuu.com/zh" }],
+    links: [
+      { type: "product", label: "打开 Moodrift", url: "https://moodrift.yibuu.com/zh" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/Moodrift" },
+    ],
   },
   {
     id: "weather-fit",
@@ -120,7 +129,10 @@ export const projects: Project[] = [
     createdAt: "2026.02",
     updatedAt: "2026.07.30",
     progress: 64,
-    links: [{ type: "product", label: "打开 Weather Fit", url: "https://outfit.yibuu.com/" }],
+    links: [
+      { type: "product", label: "打开 Weather Fit", url: "https://outfit.yibuu.com/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/weather-outfit-recommender" },
+    ],
   },
   {
     id: "runcoach-agent",
@@ -139,7 +151,10 @@ export const projects: Project[] = [
     updatedAt: "2026.08.04",
     progress: 58,
     note: "正在把“知道我的训练”变成真正有用的陪伴。",
-    links: [{ type: "product", label: "打开 Runcoach Agent", url: "https://runcoach-agent-tau.vercel.app/" }],
+    links: [
+      { type: "product", label: "打开 Runcoach Agent", url: "https://runcoach-agent-tau.vercel.app/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/runcoach-agent" },
+    ],
   },
   {
     id: "pdf-frames",
@@ -158,7 +173,10 @@ export const projects: Project[] = [
     createdAt: "2026.05",
     updatedAt: "2026.08.03",
     progress: 96,
-    links: [{ type: "product", label: "打开 PDF Frames", url: "https://pdf2img.yibuu.com/" }],
+    links: [
+      { type: "product", label: "打开 PDF Frames", url: "https://pdf2img.yibuu.com/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/pdf2img" },
+    ],
   },
   {
     id: "yibu",
@@ -177,7 +195,10 @@ export const projects: Project[] = [
     createdAt: "2024.08",
     updatedAt: "2026.09.04",
     progress: 76,
-    links: [{ type: "product", label: "打开 yibuu.com", url: "https://yibuu.com/" }],
+    links: [
+      { type: "product", label: "打开 yibuu.com", url: "https://yibuu.com/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/yibu-website" },
+    ],
   },
   {
     id: "phrasechu",
@@ -239,7 +260,7 @@ export const projects: Project[] = [
     createdAt: "2025.08",
     updatedAt: "2026.04.12",
     progress: 100,
-    links: [{ type: "github", label: "打开 RunBridge Release", url: "https://github.com/wenkangzhou/run_bridge/releases" }],
+    links: [{ type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/run_bridge" }],
   },
   {
     id: "cocos-practice",
@@ -258,7 +279,10 @@ export const projects: Project[] = [
     updatedAt: "2026.06.18",
     progress: 18,
     note: "正在研究 Web 部署，先把第一版入口接入实验室。",
-    links: [{ type: "product", label: "打开 cocos_practice", url: "https://cocos-practice-gamma.vercel.app/" }],
+    links: [
+      { type: "product", label: "打开 cocos_practice", url: "https://cocos-practice-gamma.vercel.app/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/cocos_practice" },
+    ],
   },
   {
     id: "mario-go",
@@ -276,7 +300,7 @@ export const projects: Project[] = [
     createdAt: "2026.06",
     updatedAt: "2026.08.06",
     progress: 36,
-    links: [{ type: "github", label: "打开 mario-go Release", url: "https://github.com/wenkangzhou/Mario-Go/releases/tag/v0.1.1" }],
+    links: [{ type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/Mario-Go" }],
   },
 ];
 

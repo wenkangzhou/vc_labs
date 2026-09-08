@@ -78,7 +78,7 @@ a { text-decoration: none; }
 
 .projects { padding: 44px 0 78px; }
 .projects-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 30px; }
-.projects-heading span, .projects-heading p, .tile-topline, .dock-footer { font-family: "SFMono-Regular", "SF Mono", Consolas, monospace; text-transform: uppercase; letter-spacing: .13em; }
+.projects-heading span, .projects-heading p, .tile-topline, .tile-github, .dock-footer { font-family: "SFMono-Regular", "SF Mono", Consolas, monospace; text-transform: uppercase; letter-spacing: .13em; }
 .projects-heading span { display: block; margin-bottom: 9px; color: #72a9ff; font-size: 10px; }
 .projects-heading h1 { margin: 0; font-size: clamp(3.15rem, 6vw, 5.6rem); font-weight: 580; letter-spacing: -.075em; line-height: .9; }
 .projects-heading p { margin: 0 0 5px; color: var(--faint); font-size: 9px; }
@@ -108,6 +108,9 @@ a { text-decoration: none; }
 .tile-topline { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--faint); font-size: 9px; }
 .tile-open-label { color: color-mix(in srgb, var(--accent), white 20%); opacity: 0; transform: translateX(-5px); transition: opacity 180ms ease, transform 180ms ease; }
 .project-tile:hover .tile-open-label, .project-tile:focus-within .tile-open-label { opacity: 1; transform: translateX(0); }
+.tile-github { position: absolute; z-index: 3; top: 27px; right: 27px; color: color-mix(in srgb, var(--accent), white 20%); font-size: 9px; opacity: 0; transform: translateX(-5px); transition: opacity 180ms ease, transform 180ms ease; }
+.tile-github:hover, .tile-github:focus-visible { color: var(--text); }
+.project-tile:hover .tile-github, .project-tile:focus-within .tile-github { opacity: 1; transform: translateX(0); }
 .tile-copy { position: relative; z-index: 2; display: flex; max-width: 38ch; flex-direction: column; margin: auto 0 24px; }
 .tile-copy strong { display: block; font-size: 23px; font-weight: 610; letter-spacing: -.045em; line-height: 1.15; }
 .tile-copy > span { display: -webkit-box; margin-top: 13px; overflow: hidden; color: var(--muted); font-size: 14px; line-height: 1.65; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
@@ -135,7 +138,7 @@ a { text-decoration: none; }
 .dialog-close { position: absolute; top: 15px; right: 15px; display: grid; width: 34px; height: 34px; padding: 0; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); background: transparent; font-size: 23px; line-height: 1; }
 .dialog-close:hover { color: var(--text); border-color: var(--line-strong); }
 .qr-dialog-copy > span { color: color-mix(in srgb, var(--accent), white 18%); font-family: "SFMono-Regular", "SF Mono", Consolas, monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
-.qr-dialog-copy h2 { margin: 12px 0 10px; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 610; letter-spacing: -.065em; line-height: 1; }
+.qr-dialog-copy h2 { margin: 12px 0 10px; font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 610; letter-spacing: -.065em; line-height: 1; white-space: nowrap; }
 .qr-dialog-copy p { margin: 0; color: var(--muted); font-size: 14px; }
 .qr-frame { padding: 18px; border-radius: 22px; background: #fff; box-shadow: 0 22px 60px rgba(0, 0, 0, .22); }
 .qr-frame img { display: block; width: 100%; height: auto; border-radius: 12px; }
@@ -163,6 +166,7 @@ a { text-decoration: none; }
   .project-tile, .project-tile-featured { grid-column: span 1; min-height: 230px; border-radius: 21px; }
   .project-tile-featured { min-height: 272px; }
   .tile-hit-area { padding: 22px; }
+  .tile-github { top: 22px; right: 22px; }
   .tile-copy { margin-bottom: 21px; }
   .tile-copy strong { font-size: 21px; }
   .project-tile-featured .tile-copy { max-width: 72%; margin-bottom: 28px; }
@@ -175,5 +179,5 @@ a { text-decoration: none; }
   .qr-frame { width: min(290px, 100%); margin-inline: auto; }
 }
 
-@media (hover: none) { .tile-open-label { opacity: 1; transform: none; } }
+@media (hover: none) { .tile-open-label, .tile-github { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
