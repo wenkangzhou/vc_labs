@@ -245,6 +245,28 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "maze",
+    name: "儿童迷宫",
+    englishName: "Maze",
+    shortDescription: "在触屏上划线走迷宫的儿童闯关应用，5 个难度 100 张关卡，进度本地保存。",
+    description:
+      "一个移动端优先的迷宫闯关应用：孩子用手指直接划线探索，笔触高容错，撞了墙随时重来。局部提示、完整答案、计时星级、逐关解锁和成就统计都在，纯前端静态部署，不依赖账号和服务器。",
+    motivation: "好的儿童游戏不需要注册和联网，打开就能玩，关掉还能接着昨天的关卡继续。",
+    category: ["儿童教育", "游戏"],
+    tags: ["迷宫", "儿童", "触屏", "单机"],
+    status: "available",
+    favorite: true,
+    techStack: ["Next.js", "React", "Tailwind CSS", "Vitest"],
+    theme: "#f59e0b",
+    createdAt: "2026.09",
+    updatedAt: "2026.09.20",
+    progress: 90,
+    links: [
+      { type: "product", label: "打开 Maze", url: "https://maze.yibuu.com/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/Maze" },
+    ],
+  },
+  {
     id: "runbridge",
     name: "RunBridge",
     englishName: "RunBridge",
