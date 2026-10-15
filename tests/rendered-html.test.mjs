@@ -32,6 +32,8 @@ test("server-renders the compact project dock", async () => {
   assert.match(html, /biu_calendar/);
   assert.match(html, /mario-go/);
   assert.match(html, /cocos_practice/);
+  assert.match(html, /基于 Unity 制作的 3D 开放世界 Demo/);
+  assert.match(html, /href="https:\/\/cozyworld\.yibuu\.com\/"/);
   assert.match(html, /基于 Cocos Creator 制作/);
   assert.match(html, /PDF Frames/);
   assert.match(html, /PhraseChu/);
@@ -61,6 +63,7 @@ test("keeps project content in data files", async () => {
   assert.match(data, /run-blue/);
   assert.match(data, /pdf-frames/);
   assert.match(data, /biu-calendar/);
+  assert.match(data, /id: "cozyworld"/);
   assert.doesNotMatch(data, /seedling-pin|yibu-trail/);
   assert.match(page, /from "\.\.\/src\/data\/projects"/);
   assert.match(page, /target="_blank"/);

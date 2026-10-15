@@ -307,6 +307,25 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "cozyworld",
+    name: "CozyWorld",
+    englishName: "CozyWorld",
+    shortDescription: "基于 Unity 制作的 3D 开放世界 Demo。",
+    description:
+      "一个基于 Unity 的 3D 开放世界 Demo，可以直接进入线上体验。",
+    motivation: "把对 3D 世界的想法做成一个可以亲自走进去的空间。",
+    category: ["游戏", "视觉实验"],
+    tags: ["Unity", "3D", "开放世界", "Demo"],
+    status: "available",
+    techStack: ["Unity"],
+    theme: "#8fca9a",
+    createdAt: "2026.10",
+    updatedAt: "2026.10.15",
+    links: [
+      { type: "product", label: "打开 CozyWorld", url: "https://cozyworld.yibuu.com/" },
+    ],
+  },
+  {
     id: "mario-go",
     name: "马里奥小游戏",
     englishName: "mario-go",
