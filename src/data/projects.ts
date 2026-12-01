@@ -267,6 +267,26 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "parking-practice",
+    name: "慢慢停 · 停车练习",
+    englishName: "Parking Practice",
+    shortDescription: "在简化 3D 场景中练习侧方停车和倒车入库，直观看清转向与倒车轨迹。",
+    description:
+      "一个免登录的停车练习模拟器：支持俯视与车外视角、SUV 与轿车切换，通过屏幕方向盘、踏板或键盘操控车辆，结合预测辅助线、接近提示音和碰撞反馈反复练习。",
+    motivation: "把停车时难以想象的空间关系，变成可以反复操作、随时重练的直观练习。",
+    category: ["学习", "游戏"],
+    tags: ["停车", "驾驶", "3D", "模拟"],
+    status: "available",
+    techStack: ["TypeScript", "Vite", "Three.js"],
+    theme: "#62c49b",
+    createdAt: "2026.11",
+    updatedAt: "2026.12.01",
+    links: [
+      { type: "product", label: "打开慢慢停", url: "https://parking-practice-sage.vercel.app/" },
+      { type: "github", label: "GitHub", url: "https://github.com/wenkangzhou/parking-practice" },
+    ],
+  },
+  {
     id: "runbridge",
     name: "RunBridge",
     englishName: "RunBridge",
